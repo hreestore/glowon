@@ -10,7 +10,7 @@ const FEATURES = [
   {
     icon: "solar:delivery-linear",
     title: "Free Shipping",
-    description: "On order above NPR 2500",
+    description: "On order above NPR 6000",
   },
   {
     icon: "solar:wallet-money-linear",
